@@ -1,0 +1,30 @@
+seed: 17
+data:
+  manifest: data/demonstrations.jsonl
+  demonstration_budget: 25
+  image_size: 224
+  workers: 16
+model:
+  latent_dim: 1024
+  action_dim: 7
+  codebook_size: 512
+  imagination_horizon: 15
+train:
+  batch_size: 256
+  gradient_accumulation: 1
+  world_size: 8
+  interactions: 100000
+  steps: 250000
+  learning_rate: 0.000003
+  min_learning_rate: 0.00000003
+  weight_decay: 0.01
+  warmup_steps: 10000
+  precision: bf16
+  gradient_clip: 1.0
+  evaluation_episodes: 100
+  seeds: 8
+loss:
+  behavior_cloning: 0.1 # reported in manuscript; configuration requires verification
+  imagined_return: 0.5
+  value: 0.5
+  entropy: 0.001

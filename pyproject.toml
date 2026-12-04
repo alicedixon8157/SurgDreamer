@@ -1,0 +1,40 @@
+[build-system]
+requires = ["setuptools==70.1.1", "wheel==0.43.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "surgdreamer"
+version = "0.1.0"
+description = "Latent world model pre-training for surgical video"
+requires-python = "==3.10.*"
+dependencies = [
+  "torch==2.1.2",
+  "torchvision==0.16.2",
+  "numpy==1.26.4",
+  "omegaconf==2.3.0",
+  "hydra-core==1.3.2",
+  "av==11.0.0",
+  "einops==0.7.0",
+  "h5py==3.10.0",
+  "scipy==1.11.4",
+  "tqdm==4.66.4",
+]
+
+[project.scripts]
+surgdreamer-train = "surgdreamer.cli.train:main"
+surgdreamer-evaluate = "surgdreamer.cli.evaluate:main"
+surgdreamer-prepare = "surgdreamer.cli.prepare:main"
+
+[tool.setuptools]
+package-dir = {"" = "code"}
+
+[tool.setuptools.packages.find]
+where = ["code"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py310"
+
+[tool.black]
+line-length = 100
+target-version = ["py310"]

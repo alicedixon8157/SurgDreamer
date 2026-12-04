@@ -1,0 +1,17 @@
+Open-H-Embodiment
+https://huggingface.co/datasets/nvidia/PhysicalAI-Robotics-Open-H-Embodiment
+
+SurgVU videos
+https://storage.googleapis.com/isi-surgvu/surgvu24_videos_only.zip
+
+SurgVU labels
+https://storage.googleapis.com/isi-surgvu/surgvu24_labels_updated_v2.zip
+
+SAR-RARP50
+https://www.synapse.org/Synapse:syn56114793
+
+CoPESD
+https://github.com/gkw0010/CoPESD
+
+SurRoL
+https://github.com/med-air/SurRoL

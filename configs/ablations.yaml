@@ -1,0 +1,43 @@
+experiments:
+  full:
+    factorisation: true
+    entropy_regularisation: true
+    discrete_codebook: true
+    pixel_decoder: false
+    imagination: true
+  no_entropy:
+    factorisation: true
+    entropy_regularisation: false
+    discrete_codebook: true
+    pixel_decoder: false
+    imagination: true
+  continuous:
+    factorisation: true
+    entropy_regularisation: true
+    discrete_codebook: false
+    pixel_decoder: false
+    imagination: true
+  reconstructive:
+    factorisation: true
+    entropy_regularisation: true
+    discrete_codebook: true
+    pixel_decoder: true
+    imagination: true
+  no_imagination:
+    factorisation: true
+    entropy_regularisation: true
+    discrete_codebook: true
+    pixel_decoder: false
+    imagination: false
+  no_rcm:
+    factorisation: false
+    entropy_regularisation: true
+    discrete_codebook: true
+    pixel_decoder: false
+    imagination: true
+  no_rcm_no_imagination:
+    factorisation: false
+    entropy_regularisation: true
+    discrete_codebook: true
+    pixel_decoder: false
+    imagination: false

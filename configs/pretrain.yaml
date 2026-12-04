@@ -1,0 +1,34 @@
+seed: 17
+data:
+  manifest: data/pretrain.jsonl
+  clip_frames: 16
+  frame_stride: 2
+  image_size: 224
+  workers: 32
+model:
+  latent_dim: 1024
+  codebook_size: 512
+  action_dim: 256
+  dynamics_depth: 18
+  dynamics_heads: 16
+  factor_depth: 8
+train:
+  batch_size: 64
+  gradient_accumulation: 2
+  world_size: 8
+  steps: 500000
+  learning_rate: 0.00001
+  min_learning_rate: 0.0000001
+  weight_decay: 0.05
+  warmup_steps: 25000
+  precision: bf16
+  gradient_clip: 1.0
+  save_every: 5000
+loss:
+  prediction: 1.0
+  flow: 0.2
+  smoothness: 0.05
+  rcm: 0.5
+  mutual_information: 0.1
+  commitment: 0.25
+  entropy: 0.02
